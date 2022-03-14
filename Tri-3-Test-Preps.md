@@ -21,5 +21,8 @@
 - In our classroom, internet blockers at router and lack of admin password can make school computer less productive than personally owned computer.
 - Education is often concerned about cyberbullying, sexting, or student privacy. What do you think of investments being made in protection versus investments being made in technology education? Are digital fears expanding digital divide?
 1. How does someone empower themself in a digital world?
-2. How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte.
+  - It is important not to tie your entire identity to who you are or what you do online. Have hobbies, passions, and interests that don't depend on the internet or technology.
+2. How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte?
+  - At Del Norte, you could let someone borrow your personal computer for a while if you don't need it at the moment, and they have a hw assignment to do online, and all the school computers are occupied. Collaboration is very important.
 3. Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
+  - Some barriers at Del Norte are that it isn't made sure that every student has unlimited access to technology at home. Digital assignments are just given, and expected to be done within a certain time frame, with late points being docked if the work is delayed for any reason. Though it may not be the most common scenario in this day and age, it is important to still consider all the possibilities.
