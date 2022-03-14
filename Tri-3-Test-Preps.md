@@ -11,15 +11,11 @@
 
 
 ## Tri 3 TPT 0.2 related to Digital Divide Big Idea 5.2 -
-- Poorer or rural areas in America and other countries may have less or little access to Technology.
-- Some countries may have different or restricted access, for instance China and USA may have divide in service allowed in their countries.
-- Individual may have less access to latest updates, thus may be working on older generations of computers.
-- Religious groups like the Amish choose not to use technology.
-- San Diego county has regional distinction in many categories between Northern and Southern population, usually indicated by Interstate 8.
-- Sunnyvale CA has been know as technology hub of influence for the entirety of the United States.
-- In our environment, Del Norte CS preference is that you have your own computer so that you can work away from school.
-- In our classroom, internet blockers at router and lack of admin password can make school computer less productive than personally owned computer.
-- Education is often concerned about cyberbullying, sexting, or student privacy. What do you think of investments being made in protection versus investments being made in technology education? Are digital fears expanding digital divide?
+- Poorer or rural areas in America and other countries may have less or little access to Technology, and some countries may have different or restricted access, for instance China and USA have a divide in the services allowed on their internet.
+- Individual may have less access to latest updates, and thus may be working on older generations of computers.
+- San Diego county has regional distinction in many categories between Northern and Southern population, usually indicated by the Interstate 8, also Sunnyvale CA has been know as technology hub of influence for the entirety of the United States.
+- Del Norte CSP preferences are that you have your own computer so that you can work away from school, plus internet blockers at router and lack of admin password can make school computer less productive than personally owned computer.
+- Education officials are often concerned about cyberbullying, sexting, or student privacy, but investments being made in protection (immense) versus investments being made in technology education (bare minimum) are at a large disparity. Are digital fears expanding digital divide?
 1. How does someone empower themself in a digital world?
   - It is important not to tie your entire identity to who you are or what you do online. Have hobbies, passions, and interests that don't depend on the internet or technology.
 2. How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte?
