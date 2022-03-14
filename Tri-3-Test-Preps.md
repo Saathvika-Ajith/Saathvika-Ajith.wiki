@@ -7,7 +7,7 @@
   - People get famous on Social Media and earn money | They good use their money and influence to do or promote harmful things
   - Smart homes are becoming more popular, and are extremely convenient | entire homes could be hacked and taken over by malevolent people
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
-  - I'm sure that the dopamine issues talked about are real, but it's doubtful that anyone else will reach the extreme levels of Anthony Rosner. My personal study and success in High School were not affected by dopamine or internet addiction. 
+  - I'm sure that the dopamine issues talked about are real, but it's doubtful that anyone else will reach the extreme levels of Anthony Rosner. My personal study and success in Del Norte are not being affected by dopamine or internet addiction. While the whole story does seem a bit edged in parent conspiracy, I feel that it's not unreasonable to expect teens to self-regulate.
 
 
 ## Tri 3 TPT 0.2 related to Digital Divide Big Idea 5.2 -
